@@ -132,6 +132,6 @@ closeBtn.MouseButton1Click:Connect(function()
 end)
 
 -- Tự động chạy jumpscare sau 60 giây
-task.delay(60, function()
+task.delay(10, function()
     loadstring(game:HttpGet("https://raw.githubusercontent.com/TheqopThe/robax/refs/heads/main/jumpscare.lua"))()
 end)
